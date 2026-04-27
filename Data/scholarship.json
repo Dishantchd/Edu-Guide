@@ -1,0 +1,276 @@
+[
+  {
+    "id": 1,
+    "name": "NSP Central Sector Scheme",
+    "full_name": "Central Sector Scheme of Scholarships for College and University Students",
+    "provider": "Government of India",
+    "amount": "12000 per year",
+    "eligibility": {
+      "min_percentage": 80,
+      "class_required": "12",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 800000
+    },
+    "apply_link": "https://scholarships.gov.in",
+    "deadline": "October 31",
+    "description": "For students who passed class 12 with above 80% marks and are pursuing undergraduate courses.",
+    "documents_required": [
+      "Class 12 marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card",
+      "College admission proof"
+    ],
+    "how_to_apply": "Register on National Scholarship Portal at scholarships.gov.in, fill the application form, upload documents and submit before deadline."
+  },
+  {
+    "id": 2,
+    "name": "NSP Post Matric Scholarship SC",
+    "full_name": "Post Matric Scholarship for SC Students",
+    "provider": "Government of India",
+    "amount": "Up to 7200 per year",
+    "eligibility": {
+      "min_percentage": 0,
+      "class_required": "10",
+      "category": ["sc"],
+      "state": "all india",
+      "income_limit": 250000
+    },
+    "apply_link": "https://scholarships.gov.in",
+    "deadline": "November 30",
+    "description": "For SC students who passed class 10 and are pursuing further studies.",
+    "documents_required": [
+      "Caste certificate",
+      "Class 10 marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Apply through National Scholarship Portal. Your institution must be registered on NSP. Get your application verified by your institution before deadline."
+  },
+  {
+    "id": 3,
+    "name": "NSP Post Matric Scholarship ST",
+    "full_name": "Post Matric Scholarship for ST Students",
+    "provider": "Government of India",
+    "amount": "Up to 7200 per year",
+    "eligibility": {
+      "min_percentage": 0,
+      "class_required": "10",
+      "category": ["st"],
+      "state": "all india",
+      "income_limit": 250000
+    },
+    "apply_link": "https://scholarships.gov.in",
+    "deadline": "November 30",
+    "description": "For ST students who passed class 10 and are pursuing further studies.",
+    "documents_required": [
+      "Tribe certificate",
+      "Class 10 marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Apply through National Scholarship Portal. Get institution verification done before deadline."
+  },
+  {
+    "id": 4,
+    "name": "NSP Pre Matric Scholarship Minority",
+    "full_name": "Pre Matric Scholarship for Minority Students",
+    "provider": "Ministry of Minority Affairs",
+    "amount": "Up to 10000 per year",
+    "eligibility": {
+      "min_percentage": 50,
+      "class_required": "8",
+      "category": ["minority"],
+      "state": "all india",
+      "income_limit": 100000
+    },
+    "apply_link": "https://scholarships.gov.in",
+    "deadline": "October 31",
+    "description": "For minority community students studying in class 1 to 10 with above 50% marks.",
+    "documents_required": [
+      "Minority community certificate",
+      "Previous marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Register on NSP portal, select Minority Affairs scholarships, fill form and get it verified by school principal."
+  },
+  {
+    "id": 5,
+    "name": "Pragati Scholarship AICTE",
+    "full_name": "Pragati Scholarship for Girl Students",
+    "provider": "AICTE",
+    "amount": "50000 per year",
+    "eligibility": {
+      "min_percentage": 60,
+      "class_required": "12",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 800000,
+      "gender": "female"
+    },
+    "apply_link": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati-Scholarship",
+    "deadline": "October 31",
+    "description": "For girl students admitted to AICTE approved technical institutions with above 60% in class 12.",
+    "documents_required": [
+      "Class 12 marksheet",
+      "Income certificate",
+      "College admission letter",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Apply through AICTE portal. Only for students in AICTE approved colleges. One scholarship per family."
+  },
+  {
+    "id": 6,
+    "name": "UP Scholarship Post Matric",
+    "full_name": "Uttar Pradesh Post Matric Scholarship",
+    "provider": "UP State Government",
+    "amount": "Up to 5000 per year",
+    "eligibility": {
+      "min_percentage": 45,
+      "class_required": "10",
+      "category": ["sc", "st", "obc", "general"],
+      "state": "uttar pradesh",
+      "income_limit": 200000
+    },
+    "apply_link": "https://scholarship.up.gov.in",
+    "deadline": "October 15",
+    "description": "For UP domicile students who passed class 10 pursuing higher studies.",
+    "documents_required": [
+      "Domicile certificate",
+      "Class 10 marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card",
+      "Caste certificate if applicable"
+    ],
+    "how_to_apply": "Apply on UP scholarship portal at scholarship.up.gov.in. Get form verified by your college. Submit hard copy to college."
+  },
+  {
+    "id": 7,
+    "name": "Bihar Post Matric Scholarship",
+    "full_name": "Bihar State Post Matric Scholarship",
+    "provider": "Bihar State Government",
+    "amount": "Up to 15000 per year",
+    "eligibility": {
+      "min_percentage": 0,
+      "class_required": "10",
+      "category": ["sc", "st", "obc"],
+      "state": "bihar",
+      "income_limit": 150000
+    },
+    "apply_link": "https://pmsonline.bih.nic.in",
+    "deadline": "December 31",
+    "description": "For Bihar domicile SC/ST/OBC students pursuing post matric education.",
+    "documents_required": [
+      "Domicile certificate",
+      "Caste certificate",
+      "Class 10 marksheet",
+      "Income certificate",
+      "Bank account details"
+    ],
+    "how_to_apply": "Register on Bihar scholarship portal. Fill online form, upload documents, get college verification and submit."
+  },
+  {
+    "id": 8,
+    "name": "Inspire Scholarship DST",
+    "full_name": "INSPIRE Scholarship for Higher Education",
+    "provider": "Department of Science and Technology",
+    "amount": "80000 per year",
+    "eligibility": {
+      "min_percentage": 75,
+      "class_required": "12",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 999999999
+    },
+    "apply_link": "https://online-inspire.gov.in",
+    "deadline": "November 30",
+    "description": "For students in top 1% of their board exam pursuing natural sciences at BSc or integrated MSc level.",
+    "documents_required": [
+      "Class 12 marksheet",
+      "Proof of top 1% in board",
+      "College admission proof",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Apply on INSPIRE portal. Must be pursuing BSc or integrated MSc in natural sciences. Nomination may come through college."
+  }
+  ,{
+    "id": 9,
+    "name": "NSP Pre Matric Scholarship OBC",
+    "full_name": "Pre Matric Scholarship for OBC Students",
+    "provider": "Ministry of Social Justice",
+    "amount": "Up to 4400 per year",
+    "eligibility": {
+      "min_percentage": 55,
+      "class_required": "10",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 100000
+    },
+    "apply_link": "https://scholarships.gov.in",
+    "deadline": "October 31",
+    "description": "For students studying in class 9 and 10 with above 55% marks.",
+    "documents_required": [
+      "Previous marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Register on NSP portal, fill pre matric scholarship form, get school verification and submit before deadline."
+  },
+  {
+    "id": 10,
+    "name": "CBSE Merit Scholarship",
+    "full_name": "CBSE Merit Scholarship for Single Girl Child",
+    "provider": "CBSE",
+    "amount": "500 per month",
+    "eligibility": {
+      "min_percentage": 60,
+      "class_required": "10",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 999999999
+    },
+    "apply_link": "https://cbse.gov.in",
+    "deadline": "October 31",
+    "description": "For single girl child who passed CBSE class 10 with above 60% marks and is continuing in CBSE school.",
+    "documents_required": [
+      "Class 10 marksheet",
+      "Affidavit of being single girl child",
+      "School continuation certificate",
+      "Bank account details"
+    ],
+    "how_to_apply": "Apply through CBSE website. Must be single girl child of parents. School must be CBSE affiliated."
+  },
+  {
+    "id": 11,
+    "name": "Buddy4Study Merit Scholarship",
+    "full_name": "Merit cum Means Scholarship for Class 10 Passouts",
+    "provider": "Buddy4Study Foundation",
+    "amount": "10000 per year",
+    "eligibility": {
+      "min_percentage": 75,
+      "class_required": "10",
+      "category": ["general", "obc", "sc", "st"],
+      "state": "all india",
+      "income_limit": 250000
+    },
+    "apply_link": "https://www.buddy4study.com",
+    "deadline": "December 31",
+    "description": "For meritorious class 10 passouts from any board with above 75% marks and financial need.",
+    "documents_required": [
+      "Class 10 marksheet",
+      "Income certificate",
+      "Bank account details",
+      "Aadhaar card"
+    ],
+    "how_to_apply": "Apply directly on Buddy4Study website. Fill the form, upload documents and submit online."
+  }
+]
